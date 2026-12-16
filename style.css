@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 5% 0;
+  color: #C3040B;
+  background-image: url("https://kineticrehab.com.au/wp-content/uploads/2018/12/wallpaper.wiki-HD-Cute-Christmas-Background-PIC-WPE0010773.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+h1 {
+  font-family: 'Mountains of Christmas', serif;
+}
+
+.container {
+  width: 400px;
+  max-width: 90%;
+  min-height: 450px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 2px solid #C3040B;
+  border-radius: 20px;
+  background-color: #F7F7F7;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #C3040B;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  resize: vertical;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10px;
+  background-color: #C3040B;
+  color: #fff;
+  border: none;
+  text-transform: uppercase;
+}
+
+button:hover {
+  background-color: #e3050d;
+}
+
+#result {
+  margin-top: 20px;
+  color: #235C6C;
+  font-weight: bold;
+}
